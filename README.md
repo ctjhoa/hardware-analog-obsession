@@ -38,6 +38,7 @@ The maintainer of this page respects all intellectual property rights. This list
 | Neve® 1073™                                                  | [BritChannel](https://www.patreon.com/posts/britbundle-79798060)                      |                                                |
 | Neve® 8028™                                                  | [CHANNEV](https://www.patreon.com/posts/channev-52960238)                             |                                                |
 | Neve® 2264A™ CV Compressor/Limiter                           | [Britpressor ](https://www.patreon.com/posts/britbundle-79798060)                     |                                                |
+| Neve 33609 Discrete Stereo Compressor / Limiter              | [DBridge](https://www.patreon.com/analogobsession/posts/dbridge-177135976)            | Mono 2264                                      |
 | Pultec® EQP-1A™                                              | [Rare Bundle](https://www.patreon.com/posts/rare-bundle-90832098) / [POORTEC](https://www.patreon.com/posts/poortec-119632465) |       |
 | Rupert Neve Designs® Portico 5033™                           | [FIVER](https://www.patreon.com/posts/fiver-48483719)                                 |                                                |
 | Solid State Logic (SSL)® E series EQ™                        | [SSQ](https://www.patreon.com/posts/ssq-54598496)                                     |                                                |
